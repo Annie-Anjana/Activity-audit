@@ -17,7 +17,7 @@ Amazon Simple Storage Service (Amazon S3) is an object storage service used to s
 |---|---|---|
 | 1 | Cloud Provider | Amazon Web Services (AWS) |
 | 2 | Storage Service | Amazon S3 |
-| 3 | Bucket Name | jeevithak-cloud-storage-001 |
+| 3 | Bucket Name | annieanjana |
 | 4 | AWS Region | Asia Pacific (Mumbai) |
 | 5 | Region Code | ap-south-1 |
 | 6 | Number of Stored Objects | 4 |
@@ -27,10 +27,10 @@ Amazon Simple Storage Service (Amazon S3) is an object storage service used to s
 
 | No. | Object Name | File Type | Storage Service |
 |---|---|---|---|
-| 1 | CLOUD SECURITY1.pdf | PDF | Amazon S3 |
-| 2 | cloud.doc | DOC | Amazon S3 |
-| 3 | Screenshot 2026-09-14 231137.png | PNG | Amazon S3 |
-| 4 | student.txt | TXT | Amazon S3 |
+| 1 | cs exp1.pdf | PDF | Amazon S3 |
+| 2 | EXPERIMENT 4.doc | DOC | Amazon S3 |
+| 3 | EXPERIMENT 6.doc | DOC | Amazon S3 |
+| 4 | WhatsApp Image 2026-02-02 at 8.04.39 AM.jpeg | jpeg | Amazon S3 |
 
 ## 5. AWS CONFIGURATION SCREENSHOTS
 
